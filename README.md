@@ -12,7 +12,7 @@
   <a href="https://github.com/gun-py?tab=repositories">GitHub repositories</a>
 </p>
 
-I build models for 3D scenes, scientific measurements, and text. I studied mechanical engineering at **IIT (ISM) Dhanbad**, where my thesis used transformers to forecast the motion of active Brownian particles. I now work as a senior data scientist in healthcare.
+I build models for 3D scenes, scientific measurements, and text. I studied mechanical engineering at **IIT (ISM) Dhanbad** and now work as a senior data scientist in healthcare.
 
 | FinCausal 2021 | Kaggle Expert | Inter IIT Tech Meet |
 | :---: | :---: | :---: |
@@ -20,9 +20,11 @@ I build models for 3D scenes, scientific measurements, and text. I studied mecha
 
 ## Research
 
-- **Geometric learning.** I'm exploring how local surface geometry can guide attention in point clouds for 3D anomaly detection. My previous work includes semantic segmentation of large LiDAR scenes.
+- **Geometric learning.** I work on semantic segmentation of large LiDAR scenes and on detecting anomalies in 3D data.
 - **Scientific machine learning.** I work on problems where a model can draw on what we know about the underlying physics, from particle motion and battery dynamics to interferometer design.
 - **Clinical and financial NLP.** I've worked on mapping clinical text to SNOMED CT and extracting cause-and-effect relationships from financial documents.
+
+> **In progress** · I’m studying how local surface geometry can guide attention in point clouds. The goal is to make it easier to distinguish unusual structures from changes in viewpoint or sampling density.
 
 ## Featured projects
 
@@ -62,6 +64,10 @@ I build models for 3D scenes, scientific measurements, and text. I studied mecha
 | [Mechanisms of action prediction](https://github.com/gun-py/Mechanisms-of-Action-Prediction) | Predicts drug mechanisms from cellular response data. Earned a Kaggle silver medal. |
 | [SEC filings analyzer](https://github.com/gun-py/SEC-filling-Analyzer-for-SaaS-Companies) | Analyzes company filings and flags signs of financial fraud. Built for the Inter IIT Tech Meet. |
 | [DataDash recommender](https://github.com/gun-py/DataDash21-Team-InfiniteTsukuyomi) | Combines RankNet and LambdaMART for a learning-to-rank recommendation system. |
+| [Pairwise and listwise ranking models](https://github.com/gun-py/plan-ranking-nets) | Explores Bradley–Terry and Plackett–Luce models for ranking alternatives. |
+| [Adaptive curve fitting](https://github.com/gun-py/AdaptiveCurveFit) | Experiments with curve fitting for non-uniform equations. |
+| [Evergreen webpage classification](https://github.com/gun-py/StumbleUpon-Averaging-Ensemble) | Combines BERT, tree-based models, and traditional classifiers to identify content with lasting relevance. |
+| [Tabular model ensembling](https://github.com/gun-py/TPS2021-Extreme-Tabular-Ensembling) | A Gold-region solution for Kaggle’s 2021 Tabular Playground Series. |
 
 ## Selected publications
 
@@ -80,6 +86,24 @@ I build models for 3D scenes, scientific measurements, and text. I studied mecha
 | **Nielsen** | NLP research on transformer models and text classification. |
 | **IISc Bangalore** | Real-time state-of-charge estimation for electric vehicle batteries. |
 
+## Education
+
+**B.Tech in Mechanical Engineering** · IIT (ISM) Dhanbad · 2019–2023
+
+My undergraduate thesis, **Forecasting Brownian Dynamics of Active Particles Using Pre-LN Transformers with Linear LSTM Embedding**, used sequence models to forecast the motion of active Brownian particles under Langevin dynamics.
+
+## Competition results
+
+| Competition | Result |
+| --- | --- |
+| **Kaggriculture 2026** | Kaggle silver medal for a farm-management simulation agent. |
+| **Learn2Design 2026** | 28th of 110 in gravitational-wave detector design. |
+| **ROGII Wellbore Geology Prediction** | Kaggle silver medal in wellbore geosteering. |
+| **Inter IIT Tech Meet 10.0** | Bronze medal for a system that analyzes SEC filings. |
+| **FinCausal 2021** | 2nd overall and best exact-match score. |
+| **DataDash 2021** | Finalist. 2nd on the public leaderboard and 5th on the private leaderboard. |
+| **Mechanisms of Action Prediction** | Kaggle silver medal in Harvard’s drug-response prediction challenge. |
+
 ## Toolkit
 
 | Area | Tools |
@@ -89,6 +113,4 @@ I build models for 3D scenes, scientific measurements, and text. I studied mecha
 | **Retrieval and graphs** | FAISS, Neo4j |
 | **Infrastructure** | Docker, AWS, Azure |
 
-**Kaggle silver medals** · Kaggriculture · ROGII Wellbore Geology Prediction · Harvard's Mechanisms of Action Prediction
-
-Outside work, I enjoy PC games, films, and playing guitar.
+I’m open to collaborating on 3D perception, scientific ML, and Kaggle competitions. Outside work, I enjoy PC games, films, and playing guitar.
